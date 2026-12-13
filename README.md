@@ -13,7 +13,7 @@
 
 ### DO YOU WANT TO TREAT ME? 🌟🌟🌟
 Is my code/project useful to you?
-https://saweria.co/premanterminal
+https://saweria.co/queenshagaming
 - 🍡 treat me a snack of $1 USD or 10K IDR
 - ☕ treat me a cup of coffee $2.5 USD or 25K IDR
 - 🍜 take me to lunch together $5 USD or 50K IDR
