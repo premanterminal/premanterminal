@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/premanterminal/premanterminal/main/assets/banner.png" alt="Preman Terminal" width="100%" />
+<img src="https://raw.githubusercontent.com/premanterminal/premanterminal/banner.png" alt="Preman Terminal" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=FF3B4A&center=true&vCenter=true&width=620&lines=Building+QAForce;Performance+testing+that+tells+the+truth;Scanners+that+find+what+matters;Learning+and+building+SOC+tooling)](https://github.com/premanterminal)
 
