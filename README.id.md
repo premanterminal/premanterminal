@@ -1,12 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Preman%20Terminal&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20QA%20%7C%20Security%20Tooling&descSize=16&descAlignY=58" alt="header" />
+<img src="https://raw.githubusercontent.com/premanterminal/premanterminal/main/assets/banner.png" alt="Preman Terminal" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=620&lines=Membangun+QAForce;Performance+test+yang+jujur+hasilnya;Scanner+yang+menemukan+hal+penting;Belajar+dan+membangun+tools+SOC)](https://github.com/premanterminal)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=FF3B4A&center=true&vCenter=true&width=620&lines=Membangun+QAForce;Performance+test+yang+jujur+hasilnya;Scanner+yang+menemukan+hal+penting;Belajar+dan+membangun+tools+SOC)](https://github.com/premanterminal)
 
-<a href="https://github.com/premanterminal"><img src="https://komarev.com/ghpvc/?username=premanterminal&label=Profile%20Views&color=0e75b6&style=flat-square" alt="profile views" /></a>
-<a href="https://github.com/premanterminal?tab=followers"><img src="https://img.shields.io/github/followers/premanterminal?label=Followers&style=flat-square&color=2ea44f" alt="followers" /></a>
-<a href="https://premanterminal.taplink.id/"><img src="https://img.shields.io/badge/Dukung%20Saya-taplink-ff6b35?style=flat-square" alt="support" /></a>
+<a href="https://github.com/premanterminal"><img src="https://komarev.com/ghpvc/?username=premanterminal&label=Profile%20Views&color=e11d2e&style=flat-square" alt="profile views" /></a>
+<a href="https://github.com/premanterminal?tab=followers"><img src="https://img.shields.io/github/followers/premanterminal?label=Followers&style=flat-square&color=b91c1c" alt="followers" /></a>
+<a href="https://premanterminal.github.io/"><img src="https://img.shields.io/badge/Website-premanterminal.github.io-0b0b0f?style=flat-square&labelColor=e11d2e" alt="website" /></a>
+<a href="https://premanterminal.taplink.id/"><img src="https://img.shields.io/badge/Dukung%20Saya-taplink-e11d2e?style=flat-square" alt="support" /></a>
 
 [English](https://github.com/premanterminal/premanterminal/blob/main/README.md) | **Bahasa Indonesia**
 
@@ -21,7 +22,7 @@ Fullstack web dan app developer yang saat ini fokus pada **quality engineering d
 - Fullstack development dengan Laravel dan Flutter
 - Sedang belajar Clean Code, Symfony, dan React.js
 - Terbuka untuk kerja remote dan kolaborasi open source
-- Tanya saya soal Java, Laravel, Flutter, C#, MySQL, SQL Server, Bash, dan awk
+- Tanya saya soal Python, Java, Laravel, Flutter, C#, MySQL, SQL Server, Bash, dan awk
 
 ---
 
@@ -41,6 +42,7 @@ Fullstack web dan app developer yang saat ini fokus pada **quality engineering d
 **Bahasa Pemrograman**
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
@@ -80,12 +82,12 @@ Fullstack web dan app developer yang saat ini fokus pada **quality engineering d
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=premanterminal&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=id" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=premanterminal&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&locale=id" alt="top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=premanterminal&show_icons=true&bg_color=0b0b0f&title_color=ff3b4a&icon_color=ff3b4a&text_color=e5e5e5&hide_border=true&count_private=true&locale=id" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=premanterminal&layout=compact&bg_color=0b0b0f&title_color=ff3b4a&icon_color=ff3b4a&text_color=e5e5e5&hide_border=true&langs_count=8&locale=id" alt="top languages" />
 
-<img src="https://streak-stats.demolab.com/?user=premanterminal&theme=tokyonight&hide_border=true&locale=id" alt="streak" />
+<img src="https://streak-stats.demolab.com/?user=premanterminal&background=0b0b0f&ring=ff3b4a&fire=ff3b4a&currStreakLabel=ff3b4a&currStreakNum=ffffff&sideNums=ffffff&sideLabels=e5e5e5&dates=9ca3af&stroke=3a0d12&hide_border=true&locale=id" alt="streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=premanterminal&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=premanterminal&bg_color=0b0b0f&color=ff3b4a&line=e11d2e&point=ffffff&area_color=e11d2e&hide_border=true&area=true" alt="activity graph" />
 
 </div>
 
@@ -117,7 +119,7 @@ Kalau kode atau proyek saya bermanfaat untukmu, kamu bisa mendukung lewat link d
 
 <div align="center">
 
-[![Dukung](https://img.shields.io/badge/Dukung%20via%20Taplink-premanterminal.taplink.id-ff6b35?style=for-the-badge)](https://premanterminal.taplink.id/)
+[![Dukung](https://img.shields.io/badge/Dukung%20via%20Taplink-premanterminal.taplink.id-e11d2e?style=for-the-badge)](https://premanterminal.taplink.id/)
 
 </div>
 
@@ -127,9 +129,9 @@ Kalau kode atau proyek saya bermanfaat untukmu, kamu bisa mendukung lewat link d
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-premanterminal@protonmail.com-6d4aff?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:premanterminal@protonmail.com)
+[![Email](https://img.shields.io/badge/Email-flutterqueen888@gmail.com-b91c1c?style=for-the-badge&logo=gmail&logoColor=white)](mailto:flutterqueen888@gmail.com)
 [![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/15311549/preman-terminal)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e11d2e,50:7a0a12,100:0b0b0f&height=100&section=footer" alt="footer" />
 
 </div>
