@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preman Terminal</title>
+<meta name="description" content="Fullstack developer, QA and security tooling. QAForce, performance test, scanner, SOC.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0f;--red:#e11d2e;--hot:#ff3b4a;--deep:#4a070d;--ink:#f1eaea;--mute:#a79a9c;--line:#2a1316}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 "IBM Plex Sans",system-ui,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;right:-18vmin;top:50%;width:90vmin;height:90vmin;transform:translateY(-50%);background:url(assets/logo.png) center/contain no-repeat;opacity:.09;filter:blur(1.5px) saturate(1.2);pointer-events:none;z-index:0}
+body:after{content:"";position:fixed;inset:0;background:radial-gradient(70vmin 70vmin at 85% 40%,rgba(225,29,46,.22),transparent 70%);pointer-events:none;z-index:0}
+main,header,footer{position:relative;z-index:1;max-width:920px;margin:0 auto;padding:0 24px}
+h1,h2{font-family:Syne,sans-serif}
+a{color:var(--hot);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+html[lang=id] .en,html[lang=en] .id{display:none}
+nav{display:flex;justify-content:flex-end;padding-top:22px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--mute);padding:6px 16px;font:500 14px "IBM Plex Sans",sans-serif;cursor:pointer}
+html[lang=id] .lang [data-l=id],html[lang=en] .lang [data-l=en]{background:var(--red);color:#fff}
+.hero{display:flex;align-items:center;gap:40px;padding:70px 0 80px}
+.hero img{width:210px;height:210px;flex:none;filter:drop-shadow(0 0 28px rgba(255,40,55,.55)) drop-shadow(0 0 80px rgba(225,29,46,.35))}
+h1{font-size:clamp(40px,7vw,68px);line-height:1.02;font-weight:800;letter-spacing:-.02em}
+.sub{color:var(--mute);margin:14px 0 24px;max-width:46ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{padding:10px 20px;border-radius:6px;border:1px solid var(--red);color:#fff;font-weight:500}
+.btn.p{background:var(--red)}.btn:hover{background:var(--hot);border-color:var(--hot);text-decoration:none}
+section{padding:46px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;margin-bottom:22px}
+.proj{display:grid;gap:0}
+.proj div{display:grid;grid-template-columns:150px 1fr auto;gap:18px;padding:16px 0 16px 18px;border-left:3px solid var(--red);margin-bottom:10px;background:linear-gradient(90deg,rgba(225,29,46,.10),transparent 70%)}
+.proj b{font-family:Syne,sans-serif;font-size:19px}
+.proj span{color:var(--mute)}
+.proj em{font-style:normal;font-size:13px;color:var(--hot);align-self:center;padding-right:14px}
+.stack p{margin-bottom:16px;color:var(--mute)}
+.stack b{display:block;color:var(--ink);font-weight:500;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips i{font-style:normal;font-size:14px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.02)}
+.chips i:nth-child(3n+1){border-color:#7a0a12}
+blockquote{padding:4px 0 4px 20px;border-left:3px solid var(--red);margin-bottom:22px;font-size:19px}
+blockquote small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+footer{padding:40px 24px 60px;color:var(--mute);border-top:1px solid var(--line);font-size:15px}
+@media(max-width:640px){.hero{flex-direction:column;align-items:flex-start;padding-top:40px}.hero img{width:150px;height:150px}.proj div{grid-template-columns:1fr;gap:4px}.proj em{padding:0}}
+@media(prefers-reduced-motion:no-preference){.hero img{animation:rise 1s ease-out both}@keyframes rise{from{opacity:0;transform:scale(.94)}}}
+</style>
+</head>
+<body>
+<header>
+<nav><div class="lang" role="group" aria-label="Language"><button data-l="id">ID</button><button data-l="en">EN</button></div></nav>
+<div class="hero">
+<img src="assets/logo.png" alt="Preman Terminal logo">
+<div>
+<h1>Preman Terminal</h1>
+<p class="sub"><span class="id">Fullstack developer yang sedang fokus pada QA dan security tooling.</span><span class="en">Fullstack developer focused on QA and security tooling.</span></p>
+<div class="btns">
+<a class="btn p" href="https://github.com/premanterminal">GitHub</a>
+<a class="btn" href="https://premanterminal.taplink.id/"><span class="id">Dukung saya</span><span class="en">Support me</span></a>
+<a class="btn" href="mailto:flutterqueen888@gmail.com">Email</a>
+</div>
+</div>
+</div>
+</header>
+<main>
+<section>
+<h2><span class="id">Yang sedang dikembangkan</span><span class="en">Currently building</span></h2>
+<div class="proj">
+<div><b>QAForce</b><span class="id">Platform otomasi test dan alur kerja QA</span><span class="en">Test automation and QA workflow platform</span><em class="id">Dalam pengembangan</em><em class="en">In development</em></div>
+<div><b>Performance Test</b><span class="id">Load, stress, dan endurance testing</span><span class="en">Load, stress, and endurance testing</span><em class="id">Dalam pengembangan</em><em class="en">In development</em></div>
+<div><b>Scanner</b><span class="id">Pemindai kerentanan dan attack surface</span><span class="en">Vulnerability and attack surface scanning</span><em class="id">Dalam pengembangan</em><em class="en">In development</em></div>
+<div><b>SOC</b><span class="id">Monitoring, deteksi, dan incident response</span><span class="en">Monitoring, detection, and incident response</span><em class="id">Riset</em><em class="en">Research</em></div>
+</div>
+</section>
+<section class="stack">
+<h2>Tech Stack</h2>
+<p><b class="id">Bahasa</b><b class="en">Languages</b><span class="chips"><i>Python</i><i>PHP</i><i>Java</i><i>C#</i><i>Dart</i><i>JavaScript</i><i>Bash</i></span></p>
+<p><b>Framework</b><span class="chips"><i>Laravel</i><i>Flutter</i><i>Symfony</i><i>React</i></span></p>
+<p><b>Database</b><span class="chips"><i>MySQL</i><i>SQL Server</i></span></p>
+<p><b>Testing &amp; Security</b><span class="chips"><i>Selenium</i><i>k6</i><i>JMeter</i><i>Postman</i><i>Wireshark</i><i>Kali Linux</i></span></p>
+<p><b>Tools</b><span class="chips"><i>Git</i><i>Linux</i><i>Docker</i></span></p>
+</section>
+<section>
+<h2><span class="id">Kutipan</span><span class="en">Quotes</span></h2>
+<blockquote>Program testing can be used to show the presence of bugs, but never to show their absence.<small>Edsger W. Dijkstra</small></blockquote>
+<blockquote>Premature optimization is the root of all evil.<small>Donald Knuth</small></blockquote>
+<blockquote>Security is a process, not a product.<small>Bruce Schneier</small></blockquote>
+</section>
+</main>
+<footer>
+<span class="id">Kalau kode atau proyek saya bermanfaat, dukung lewat <a href="https://premanterminal.taplink.id/">Taplink</a>. Bintang di repo juga sangat berarti.</span>
+<span class="en">If my code or projects help you, you can support me via <a href="https://premanterminal.taplink.id/">Taplink</a>. A star on a repo means a lot too.</span>
+</footer>
+<script>
+(function(){var h=document.documentElement,s;try{s=localStorage.getItem('lang')}catch(e){}
+if(!s)s=(navigator.language||'id').slice(0,2)==='en'?'en':'id';h.lang=s;
+document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){h.lang=b.dataset.l;try{localStorage.setItem('lang',h.lang)}catch(e){}}})})();
+</script>
+</body>
+</html>
